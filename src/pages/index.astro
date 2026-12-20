@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
+import Campfire from '../components/Campfire.astro';
 import { articlePath, byNewest, formatDate } from '../lib/articles';
 
 const articles = byNewest(await getCollection('posts'));
@@ -27,4 +28,6 @@ const articles = byNewest(await getCollection('posts'));
       ))}
     </ol>
   </section>
+
+  <Campfire />
 </BaseLayout>
